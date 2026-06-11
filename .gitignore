@@ -7,3 +7,9 @@ __pycache__/
 *.pyc
 .env
 .env.local
+
+# skills.sh CLI install artifacts (when running `npx skills add` in this dir)
+.agents/
+.claude/
+.cursor/
+skills-lock.json
