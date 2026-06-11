@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-9370DB.svg)](./LICENSE)
 [![Built by NeCL](https://img.shields.io/badge/Built_by-NeCL-9370DB)](https://neclco.com)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Skills-9370DB)](https://claude.com/claude-code)
+[![skills.sh](https://skills.sh/b/adjacentai/necl-skills)](https://skills.sh/adjacentai/necl-skills)
 
 > **Production-tested Claude Code Skills by [NeCL](https://neclco.com).** Extracted from how we run our own content, outreach, and engineering — not theory, not demos.
 
@@ -20,22 +21,28 @@ More skills coming. Star the repo to follow.
 
 These are **Claude Code Skills** — they live in `.claude/skills/{skill-name}/SKILL.md` and Claude picks them up automatically when relevant.
 
-### Option 1 — install one skill into your project
+### Option 1 — `npx skills add` (recommended, one command)
+
+The [skills.sh CLI](https://skills.sh) handles install for any supported agent (Claude Code, OpenCode, Codex, Cursor, and 70+ more):
 
 ```bash
-# from your project root
+# project-level
+npx skills add adjacentai/necl-skills
+
+# or globally for all your projects
+npx skills add adjacentai/necl-skills -g
+```
+
+That's it. The CLI clones the repo, drops the skills into the right folder for your agent, and you're done.
+
+### Option 2 — manual git clone
+
+If you'd rather not use the CLI:
+
+```bash
 mkdir -p .claude/skills
 git clone https://github.com/adjacentai/necl-skills.git /tmp/necl-skills
 cp -r /tmp/necl-skills/necl-content-poster .claude/skills/
-```
-
-Now in Claude Code: just describe what you want ("write a post about X") — Claude will see the skill and apply it.
-
-### Option 2 — install personally for all your projects
-
-```bash
-mkdir -p ~/.claude/skills
-cp -r /tmp/necl-skills/necl-content-poster ~/.claude/skills/
 ```
 
 ### Option 3 — fork and customize
