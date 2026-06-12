@@ -21,7 +21,21 @@ More skills coming. Star the repo to follow.
 
 These are **Claude Code Skills** — they live in `.claude/skills/{skill-name}/SKILL.md` and Claude picks them up automatically when relevant.
 
-### Option 1 — `npx skills add` (recommended, one command)
+### Option 1 — native Claude Code plugin (recommended)
+
+This repo is a Claude Code plugin marketplace. Add it once — every current and future NeCL skill becomes installable with a single command:
+
+```bash
+# add the NeCL marketplace (once)
+claude plugin marketplace add https://github.com/adjacentai/necl-skills
+
+# install the skill
+claude plugin install necl-content-poster@necl-skills
+```
+
+Updates flow through the plugin system — no re-cloning when we ship improvements.
+
+### Option 2 — `npx skills add` (one command, works across 70+ agents)
 
 The [skills.sh CLI](https://skills.sh) handles install for any supported agent (Claude Code, OpenCode, Codex, Cursor, and 70+ more):
 
@@ -35,7 +49,7 @@ npx skills add adjacentai/necl-skills -g
 
 That's it. The CLI clones the repo, drops the skills into the right folder for your agent, and you're done.
 
-### Option 2 — manual git clone
+### Option 3 — manual git clone
 
 If you'd rather not use the CLI:
 
@@ -45,7 +59,7 @@ git clone https://github.com/adjacentai/necl-skills.git /tmp/necl-skills
 cp -r /tmp/necl-skills/necl-content-poster .claude/skills/
 ```
 
-### Option 3 — fork and customize
+### Option 4 — fork and customize
 
 Each skill is a single `SKILL.md`. Fork the repo, edit the file, plug in your company context.
 
