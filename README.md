@@ -77,7 +77,7 @@ You should see `necl-content-poster` (or whichever skills you installed) in the 
 
 [neclco.com](https://neclco.com) — production-grade AI engineering. RAG systems, voice agents, Telegram bots, automation pipelines.
 
-**Need a custom Skill or MCP?** [Book a call](https://calendly.com/neclcompany/30min?utm_source=marketplace&utm_medium=github&utm_campaign=necl-skills) — we build skills, MCPs, and full AI workspaces for companies that need more than generic prompts.
+**Need a custom Skill or MCP?** Visit [neclco.com](https://neclco.com/?utm_source=marketplace&utm_medium=github&utm_campaign=necl-skills) — we build skills, MCPs, and full AI workspaces for companies that need more than generic prompts.
 
 Pair these skills with our MCP servers:
 - [necl-hn-mcp](https://github.com/adjacentai/necl-hn-mcp) — Hacker News tools for AI agents
