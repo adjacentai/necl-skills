@@ -44,7 +44,7 @@ If no such file exists, **ask the user for**:
 1. Company / personal brand name and 1-line description
 2. Audience and what they care about
 3. Tone preference (casual / professional / contrarian / etc.)
-4. Whether to include CTAs and where they should point (Calendly, DM handle, website, etc.)
+4. Whether to include CTAs and where they should point (contact form, DM handle, website, etc.)
 
 Without this context, posts will be generic. Don't skip it.
 

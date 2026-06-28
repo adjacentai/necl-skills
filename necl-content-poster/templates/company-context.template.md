@@ -40,9 +40,9 @@
 
 ## CTAs
 
-- **Primary CTA:** (e.g., "Book a call: https://calendly.com/...")
+- **Primary CTA:** (e.g., "Visit yoursite.com/contact" or "DM @yourhandle")
 - **Secondary CTA:** (e.g., "DM @yourhandle")
-- **When to use which:** (e.g., LinkedIn → Calendly link in comments; Telegram → DM handle in body; Threads → no CTA, ever)
+- **When to use which:** (e.g., LinkedIn → contact link in comments; Telegram → DM handle in body; Threads → no CTA, ever)
 
 ## Banned phrases / things to avoid
 

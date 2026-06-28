@@ -48,7 +48,7 @@ Before first use, create a `company-context.md` in your project root (or `.claud
 - Who you are, what you build/sell
 - Audience and personas
 - Tone of voice rules
-- CTAs (Calendly, DM, website)
+- CTAs (contact form, DM, website)
 
 The skill reads this and tunes all three posts to your brand. Without it, posts will be generic — the skill will ask you for context if it's missing.
 
